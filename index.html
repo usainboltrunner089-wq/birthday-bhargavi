@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Bhargavi 🎂</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+padding-top:100px;
+overflow:hidden;
+}
+
+h1{
+font-size:50px;
+text-shadow:0 0 20px yellow;
+}
+
+.cake{
+font-size:120px;
+margin:20px;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+}
+
+#msg{
+display:none;
+font-size:25px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Happy Birthday Bhargavi 🎉</h1>
+
+<div id="cake" class="cake">🎂</div>
+
+<button onclick="blow()">Blow Candles 💨</button>
+
+<div id="msg">
+🎆 Candles Blown! 🎆 <br><br>
+Happy Birthday Bhargavi 🎂💖 <br>
+May your day be filled with happiness and smiles 😊
+</div>
+
+<script>
+
+function blow(){
+
+document.getElementById("cake").innerHTML="🍰";
+document.getElementById("msg").style.display="block";
+
+for(let i=0;i<20;i++){
+
+let fire=document.createElement("div");
+
+fire.style.position="fixed";
+fire.style.width="8px";
+fire.style.height="8px";
+fire.style.background="yellow";
+fire.style.borderRadius="50%";
+fire.style.left=Math.random()*100+"vw";
+fire.style.top=Math.random()*100+"vh";
+fire.style.boxShadow="0 0 20px 10px orange";
+
+document.body.appendChild(fire);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
